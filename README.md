@@ -176,4 +176,4 @@ Improvements in high-frequency preservation for single-image 3DGS reconstruction
 
 ---
 
-*Research conducted at the Department of Electrical and Computer Engineering and Department of Mathematical Sciences, NJIT.*
+*Research being conducted indendepntly*
